@@ -1,0 +1,6 @@
+eurika:
+  clinet:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+regstray-with-eureka: true
+fetch-registry: true
